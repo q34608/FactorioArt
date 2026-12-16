@@ -293,6 +293,38 @@
     <p>实用的计算工具、用运算器搭出来的异星 CPU、能听歌的异星电台——全是游戏里的有趣创作，点开即用。</p>
   </section>
 
+  <!-- ================= 异星电台 ================= -->
+  <section class="section" aria-labelledby="sec-radio">
+    <div class="section-head">
+      <h2 id="sec-radio">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 10a8 8 0 0 1 16 0M7.5 10a4.5 4.5 0 0 1 9 0M10 13.5a2 2 0 0 1 4 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></svg>
+        异星电台
+      </h2>
+      <span class="count">1 首歌曲</span>
+    </div>
+    <p class="section-desc">播放列表里的每一首，都是一段能在异星工厂里放出来的音乐蓝图，点击即可查看蓝图字符串。</p>
+    <div class="grid">
+      <!-- 新增歌曲：复制下方卡片，把 data-file 改为对应的 .txt 文件名，并更新标题、描述与计数 -->
+      <button type="button" class="card card--radio" data-file="雨爱.txt" data-title="雨爱" data-kind="异星工厂音乐蓝图">
+        <div class="card-top">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M9 18V6l10-2v12" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              <circle cx="6.5" cy="18" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="16.5" cy="16" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </span>
+          <span class="card-tag">蓝图</span>
+        </div>
+        <h3 class="card-title">雨爱</h3>
+        <p class="card-desc">上 3 排喇叭 · 下 3 排灯，7115 + 7115 组合的异星工厂音乐蓝图。</p>
+        <span class="card-foot">查看蓝图字符串
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </button>
+    </div>
+  </section>
+
   <!-- ================= 异星工厂小工具 ================= -->
   <section class="section" aria-labelledby="sec-tools">
     <div class="section-head">
@@ -368,7 +400,7 @@
         </div>
         <h3 class="card-title">指令集文档</h3>
         <p class="card-desc">指令集说明书：每条指令的功能、参数与用法，以及如何为 CPU 编写程序和控制它。</p>
-        <span class="card-foot">到仓库阅读文档
+        <span class="card-foot">到仓库查看文档
           <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </span>
       </a>
@@ -380,44 +412,12 @@
           </span>
           <span class="card-tag">GitHub</span>
         </div>
-        <h3 class="card-title">Git仓库</h3>
-        <p class="card-desc">FactorioCPUv1 仓库主页：项目 README、架构图、使用说明与全部源文件。</p>
-        <span class="card-foot">前往仓库主页
+        <h3 class="card-title">项目主页</h3>
+        <p class="card-desc">FactorioCPUv1 项目主页：项目 README、架构图、使用说明与全部源文件。</p>
+        <span class="card-foot">前往项目主页
           <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </span>
       </a>
-    </div>
-  </section>
-
-  <!-- ================= 异星电台 ================= -->
-  <section class="section" aria-labelledby="sec-radio">
-    <div class="section-head">
-      <h2 id="sec-radio">
-        <svg viewBox="0 0 24 24" fill="none"><path d="M4 10a8 8 0 0 1 16 0M7.5 10a4.5 4.5 0 0 1 9 0M10 13.5a2 2 0 0 1 4 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></svg>
-        异星电台
-      </h2>
-      <span class="count">1 首歌曲</span>
-    </div>
-    <p class="section-desc">播放列表里的每一首，都是一段能在异星工厂里放出来的音乐蓝图，点击即可查看蓝图字符串。</p>
-    <div class="grid">
-      <!-- 新增歌曲：复制下方卡片，把 data-file 改为对应的 .txt 文件名，并更新标题、描述与计数 -->
-      <button type="button" class="card card--radio" data-file="雨爱.txt" data-title="雨爱" data-kind="异星工厂音乐蓝图">
-        <div class="card-top">
-          <span class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none">
-              <path d="M9 18V6l10-2v12" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-              <circle cx="6.5" cy="18" r="2.5" stroke="currentColor" stroke-width="1.6"/>
-              <circle cx="16.5" cy="16" r="2.5" stroke="currentColor" stroke-width="1.6"/>
-            </svg>
-          </span>
-          <span class="card-tag">蓝图</span>
-        </div>
-        <h3 class="card-title">雨爱</h3>
-        <p class="card-desc">上 3 排喇叭 · 下 3 排灯，7115 + 7115 组合的异星工厂音乐蓝图。</p>
-        <span class="card-foot">查看蓝图字符串
-          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </span>
-      </button>
     </div>
   </section>
 
